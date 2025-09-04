@@ -1,0 +1,42 @@
+table{
+    margin-top: 10rem;
+    margin-left: auto;
+    margin-right: auto; 
+
+}
+
+.table{
+    width: 80%;
+}
+
+button{
+    border: none;
+    background-color: #24a0ed;
+    color: white;
+    border-radius: 5px; 
+    display: flex;
+    justify-self: center;
+
+}
+
+button:hover{
+    background-color: #1782c5;
+}
+
+td, th{
+    width: 20rem;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    padding: 10px 0;
+    background-color: #f8f8f8;
+
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.price, .Details{
+    text-align: center;
+}

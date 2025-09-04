@@ -1,0 +1,27 @@
+.welcomeHeader{
+    text-align: center
+    
+}
+
+.btn{
+    border: 2px solid #24a0ed;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: white;
+    background-color: #24a0ed;
+    display: flex;
+    margin: 1rem 0;
+    justify-self: center;
+}
+
+
+a{
+ text-decoration: none;
+ color: white;
+}
+
+
+.btn:hover{
+    background-color: #1782c5;
+}

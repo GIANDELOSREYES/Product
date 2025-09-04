@@ -1,0 +1,29 @@
+.navbar, .offcanvas{
+    background-color: #24a0ed;
+}
+
+.nav-link,.navbar-brand,.offcanvas-title{
+    color: white;
+}
+
+.navbar-toggler-icon {
+    filter: invert(100%); 
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.btn-close{
+    filter: invert(100%); 
+}
+
+.btn-close:focus{
+    outline: none;
+    box-shadow: none;
+}

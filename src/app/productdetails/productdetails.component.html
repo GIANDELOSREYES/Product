@@ -1,0 +1,15 @@
+<div *ngIf = "product">
+    <div class="card">
+    <h5 class="card-header">{{product.name}}</h5>
+    <div class="card-body">
+        <h5 class="card-text">Price: {{product.price}}</h5>
+        <h5 class="card-text">Processor: {{product.processor}}</h5>
+        <h5 class="card-text">Memory(RAM): {{product.memory}}</h5>
+        <h5 class="card-text">Storage: {{product.storage}}</h5>
+        <h5 class="card-text">Display: {{product.display}}</h5>
+        <h5 class="card-text">Operating System: {{product.os}}</h5>
+        <a routerLink="/productlist" class="btn" >Go back</a>
+    </div>
+    </div>
+</div>
+

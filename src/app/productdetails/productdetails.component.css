@@ -1,0 +1,17 @@
+.card{
+    margin-top: 15rem;
+    width: 50%;
+    display: flex;
+    justify-self: center;
+}
+
+.btn{
+    background-color: #24a0ed;
+    color: white;
+    border: none;
+}
+
+.card-header{
+    background-color: #24a0ed;
+    color: white;
+}
